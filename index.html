@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritzmar T. Cabading | Data Analyst & Web Developer</title>
+    <meta name="description" content="Ritzmar T. Cabading — BSIT Cum Laude graduate specializing in Data Analytics, AI Automation, and Web Development. Explore dashboards, automation tools, and full-stack projects." />
+    <meta name="author" content="Ritzmar T. Cabading" />
+    <meta name="theme-color" content="#0b0e14" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ritzmar T. Cabading | Data Analyst & Web Developer" />
+    <meta property="og:description" content="BSIT Cum Laude graduate specializing in Data Analytics, AI Automation, and Web Development." />
+    <meta property="og:image" content="/images/profile/profile.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ritzmar T. Cabading | Data Analyst & Web Developer" />
+    <meta name="twitter:description" content="BSIT Cum Laude graduate specializing in Data Analytics, AI Automation, and Web Development." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("portfolio:theme");
+          if (theme !== "light" && theme !== "dark") {
+            theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          var mode = localStorage.getItem("portfolio:mode");
+          if (mode !== "data" && mode !== "developer") mode = "data";
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.setAttribute("data-mode", mode);
+        } catch (e) {}
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
