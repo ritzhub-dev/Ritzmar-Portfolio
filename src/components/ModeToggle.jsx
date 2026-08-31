@@ -1,7 +1,9 @@
+import { Code2, BarChart3 } from "lucide-react";
+
 export default function ModeToggle({ mode, setMode, compact = false }) {
   const options = [
-    { key: "data", label: "Data Analyst", short: "Analyst", emoji: "\uD83D\uDCCA" },
-    { key: "developer", label: "Developer", short: "Developer", emoji: "\uD83D\uDCBB" },
+    { key: "developer", label: "Developer", short: "Developer", Icon: Code2 },
+    { key: "data", label: "Data Analyst", short: "Analyst", Icon: BarChart3 },
   ];
 
   return (
@@ -15,7 +17,7 @@ export default function ModeToggle({ mode, setMode, compact = false }) {
       <span
         className="absolute inset-y-1 w-[calc(50%-4px)] rounded-full bg-accent transition-transform duration-300 ease-out"
         style={{
-          transform: mode === "developer" ? "translateX(calc(100% + 8px))" : "translateX(0)",
+          transform: mode === "data" ? "translateX(calc(100% + 8px))" : "translateX(0)",
         }}
         aria-hidden="true"
       />
@@ -32,7 +34,7 @@ export default function ModeToggle({ mode, setMode, compact = false }) {
               compact ? "px-2.5 py-1.5" : "px-3.5 py-1.5"
             } ${active ? "text-white" : "text-secondary hover:text-primary"}`}
           >
-            <span aria-hidden="true">{opt.emoji}</span>
+            <opt.Icon size={compact ? 13 : 15} aria-hidden="true" />
             {compact ? (
               <span>{opt.short}</span>
             ) : (

@@ -36,8 +36,8 @@ export default function Skills({ mode }) {
           </h2>
           <p className="mt-3 text-secondary">
             {mode === "data"
-              ? "Grouped by how I actually use them \u2014 from raw data to a finished dashboard."
-              : "Grouped by layer \u2014 from interface, to server, to database."}
+              ? "Grouped by how I actually use them — from raw data to a finished dashboard."
+              : "Grouped by layer — from interface, to server, to database."}
           </p>
         </div>
 

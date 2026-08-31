@@ -21,13 +21,16 @@ You should be able to make almost every common update below **without touching a
 
 ### Change Profile Picture
 
-Replace this file (keep the exact same filename):
+There are two separate photo slots now — the Hero section and the About section can use different photos, or the same one:
 
 ```
-public/images/profile/profile.jpg
+public/images/profile/profile-hero.png    ← shown in the Hero section
+public/images/profile/profile-about.png   ← shown in the About section
 ```
 
-Use a square-ish, high-resolution photo — it's displayed inside a circular frame in the Hero and About sections.
+Replace either (or both) — keep the exact same filenames. Use a square-ish, high-resolution photo. If you'd rather use the same photo in both places, just replace both files with copies of the same image.
+
+To change the filenames or extensions, edit `heroImage` / `aboutImage` under `personal` in `src/data/content.js`.
 
 ### Add Project Screenshots
 
@@ -46,15 +49,14 @@ Open:
 src/data/projects.js
 ```
 
-Every project is one JavaScript object in the `projects` array. Field guide:
+The Projects section now shows **one unified list of projects** for every mode — not split into "data" vs "developer" sets — since every project is presented as full-stack work you built end to end. Every project is one JavaScript object in the `projects` array. Field guide:
 
 | Field          | What it does                                                                 |
 | -------------- | ----------------------------------------------------------------------------- |
 | `id`           | Unique short name, no spaces (e.g. `"bi-dashboard"`)                          |
 | `title`        | Project name shown on the card and detail view                                |
-| `category`     | Short label, e.g. `"Data Analytics"` or `"Web Development"`                   |
-| `mode`         | `"data"` or `"developer"` — which mode shows this project first               |
-| `featured`     | `true` to pin it near the top of its mode's project grid                      |
+| `category`     | Short label, e.g. `"Full-Stack Development"`                                  |
+| `featured`     | `true` to pin it near the top of the project grid                             |
 | `description`  | 1–2 sentence summary shown on the card                                        |
 | `problem`      | What problem the project solved (shown in the detail popup)                   |
 | `solution`     | How you solved it                                                             |
@@ -68,7 +70,9 @@ Every project is one JavaScript object in the `projects` array. Field guide:
 | `demo`         | Link to a live demo (leave `""` to hide the button)                           |
 | `placeholder`  | `true` if this is a placeholder project with no real build yet                |
 
-To add a brand-new project, copy an existing object in the array, change the values, and save. It will automatically appear in the right mode's project grid — no other file needs to change.
+To add a brand-new project, copy an existing object in the array, change the values, and save — it appears automatically, no other file needs to change.
+
+**Currently placeholder:** `Expense Tracker` and `Snap Booth` have generic descriptions and a code-mockup thumbnail — swap in your real screenshots, tech stack, and write-up, then flip `placeholder` to `false`.
 
 ### Replace Resume (two separate files — Data Analyst & Developer)
 

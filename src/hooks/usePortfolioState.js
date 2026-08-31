@@ -12,10 +12,10 @@ function getInitialTheme() {
 }
 
 function getInitialMode() {
-  if (typeof window === "undefined") return "data";
+  if (typeof window === "undefined") return "developer";
   const stored = window.localStorage.getItem(MODE_KEY);
   if (stored === "data" || stored === "developer") return stored;
-  return "data";
+  return "developer";
 }
 
 export function usePortfolioState() {

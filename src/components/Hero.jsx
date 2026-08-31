@@ -90,7 +90,7 @@ export default function Hero({ mode }) {
 
               <div className="relative mx-auto mt-6 h-40 w-40 overflow-hidden rounded-full border-4 border-hairline sm:h-44 sm:w-44">
                 <img
-                  src={personal.profileImage}
+                  src={personal.heroImage}
                   alt={`Portrait of ${personal.name}`}
                   className="h-full w-full object-cover"
                   loading="eager"

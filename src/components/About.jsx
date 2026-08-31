@@ -9,12 +9,9 @@ export default function About({ mode }) {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
           <span className="font-mono text-xs uppercase tracking-widest accent">About</span>
-          <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-primary sm:text-4xl">
-            The short version
-          </h2>
           <div className="mt-6 overflow-hidden rounded-2xl border border-hairline">
             <img
-              src={personal.profileImage}
+              src={personal.aboutImage}
               alt={`${personal.name} profile portrait`}
               className="aspect-[4/5] w-full object-cover"
               loading="lazy"
@@ -32,7 +29,7 @@ export default function About({ mode }) {
               icon={<GraduationCap size={18} className="accent" />}
               title="Education"
               value="BS Information Technology"
-              sub="Cavite State University \u2013 Cavite City Campus"
+              sub="Cavite State University – Cavite City Campus"
             />
             <InfoCard
               icon={<MapPin size={18} className="accent" />}
